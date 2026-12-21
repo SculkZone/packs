@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SculkZone: Battlefield and RPG in Minecraft</title>
+<meta name="description" content="Minecraft Java server with a Battlefield mode (tanks, helicopters, conquest) and an RPG. No mods needed.">
+<meta property="og:title" content="SculkZone">
+<meta property="og:description" content="Battlefield and RPG in Minecraft. No mods needed.">
+<meta property="og:image" content="/logo.webp">
+<link rel="icon" href="/icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:32px 20px;color:#e6fbf8;font:17px/1.6 system-ui,sans-serif;
+background:radial-gradient(90% 80% at 50% 105%,#0c565c 0,#062229 46%,#020c10 100%)}
+main{display:grid;grid-template-columns:minmax(0,360px) minmax(0,460px);gap:48px;align-items:center;max-width:900px}
+img{width:100%;height:auto;image-rendering:pixelated;display:block}
+h1{margin:0;font-size:clamp(34px,6vw,50px);line-height:1.05;color:#7cffeb}
+p{margin:14px 0 0;color:#b7d9d6}
+.ip{display:flex;gap:10px;margin-top:26px}
+code{flex:1;padding:12px 16px;background:#020c10;border:2px solid #17a09a;color:#fff;font:600 19px ui-monospace,monospace}
+button{padding:0 20px;border:0;background:#ff9a3d;color:#1b0d0a;font:600 16px system-ui,sans-serif;cursor:pointer}
+button:focus-visible{outline:3px solid #fff}
+small{display:block;margin-top:14px;font-size:14px;color:#8fb9b6}
+@media(max-width:720px){main{grid-template-columns:minmax(0,1fr);gap:26px}img{max-width:260px}}
+</style>
+</head>
+<body>
+<main>
+<img src="/logo.webp" width="640" height="640" alt="SculkZone logo: a sword and an assault rifle crossed over sculk and fire">
+<div>
+<h1>SculkZone</h1>
+<p id="text">War above. Something stirs below. Battlefield and RPG in Minecraft, no mods needed.</p>
+<div class="ip"><code>sculkzone.com</code><button id="copy" type="button">Copy</button></div>
+<small id="note">Minecraft Java 1.21.4 or newer.</small>
+</div>
+</main>
+<script>
+const pl = navigator.language.startsWith("pl"), copy = document.getElementById("copy");
+if (pl) {
+  document.documentElement.lang = "pl";
+  document.getElementById("text").textContent = "Na górze wojna. Na dole coś się budzi. Battlefield i RPG w Minecrafcie, bez modów.";
+  document.getElementById("note").textContent = "Minecraft Java 1.21.4 lub nowszy.";
+  copy.textContent = "Kopiuj";
+}
+copy.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText("sculkzone.com");
+    copy.textContent = pl ? "Skopiowano" : "Copied";
+  } catch {
+    getSelection().selectAllChildren(document.querySelector("code")); // plain http has no clipboard access
+  }
+});
+</script>
+</body>
+</html>
