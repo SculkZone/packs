@@ -23,9 +23,9 @@ MICROSOFT.
 2. WEAPONMECHANICS RESOURCE PACK, in Battlefield
 
 https://github.com/WeaponMechanics/ResourcePack
-Darkman_Bree and Rosstail: models. Dotoo: sound design. Stephen_GFX: logo.
+Darkman_Bree and Rosstail: models. Dotoo: sound design.
 Taken over: the sounds in assets/minecraft/sounds/, colours in
-assets/minecraft/textures/block/color/, the scope picture and pack.png. Many
+assets/minecraft/textures/block/color/ and the scope picture. Many
 weapon models in assets/minecraft/models/item/ are built on models of this pack.
 Its authors' terms, word for word:
 
