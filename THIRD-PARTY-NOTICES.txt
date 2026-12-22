@@ -43,36 +43,7 @@ Its authors' terms, word for word:
       resource packs online (Spigot, McMarket, etc.)
 
 
-3. DOKUCRAFT, THE SAGA CONTINUES, in RPG
-
-https://dokucraft.co.uk/     terms: https://dokucraft.co.uk/license
-Most textures of the RPG come from this pack in its version for Minecraft 1.8.
-They were renamed, cut, scaled and tinted for today's game. Its terms allow it
-as the official resource pack of a server with a link to its page, and not for
-commercial purposes; every texture belongs to whoever made it. The credits in the
-pack name:
-
-Doku, WantedRobot, CCCode, Bastikeks, nameless023, recneps4444, Duru,
-Leostereo, stylus02, Diece, dist7action, Wessexstock, dubca7, Aceofhrts97,
-Raziel_DSM, ACanOfWin, HienkyakuX, NoobCrafter14, MrTrofl, HabaneroArrow,
-Foodstamp, RaydenCZE, KensukeNL, Handsome_Dan, Tipiak, Investigator,
-Dark_Tundra, D00med, InsaneLaughing, Oys, SageHarpuia, Zomeraktii,
-Darkcrafter31, WolfKit, ShirtLessCow, AzzBazza, LTK_70, PlasmaSnake13,
-darthbrick, weekyZ, Milliya, jcaspian, Cpt_Punch, lordofsax, bart0nboy,
-omega234, Roostar, Kiajinn, SpitfireBro, Minechomp, Kingstoogen,
-exiledalchemist, FrIkY_, dark_pilot23, kerii, Aqua_KaZ, CommanderPearl,
-Alexium, datwr, TWiiSt3D, RadioactiveBanana9, Rorax, smuecke, aussie_modder,
-SerAaron, zaph34r, xFlakesID, FallenAwake, ManschoPanscho, Diet, Taco,
-Reubenx, fish2, Deolrin, Kyraleese, luna_panshiel, PixelJoint, Dotty_d,
-SpinBuilder, Etajims, Keto888, straxael, xXGeramNinjaXx, RawRxFuZioNzZ,
-sm284614, Namorax, themadcrafter, Holyknight3000, yair10, xXDominic13Xx,
-Rovan2008, Balthasarx, shadownick22, jkirby97, tdriling, infinity_fox,
-Malivil, SoaringAlex, ElectricGremlin, Dagnatic, Metatron, DWSkanska, iComet,
-FTWBurn, Magnarock, 99NFT, Savage_Alien, moomoomoo309, Joshofsouls1993,
-DirtDiglett, Staretta, SpAcE_mOnKeY126, InfectedSkies
-
-
-4. BETTERHUD, in Battlefield
+3. BETTERHUD, in Battlefield
 
 https://github.com/toxicity188/BetterHud
 The text shaders in the folders betterhud_* and battlefield_26_* and the fonts
@@ -80,21 +51,21 @@ in assets/betterhud/ were made by this plugin or build on it. MIT License,
 below. Copyright (c) 2024-2025 toxicity188
 
 
-5. BETTERMODEL, in Battlefield
+4. BETTERMODEL, in Battlefield
 
 https://github.com/toxicity188/BetterModel
 The files in assets/bf_creature/ were put together by this plugin from our own
 models. MIT License, below. Copyright (c) 2024-2026 toxicity188
 
 
-6. GNU UNIFONT, in Battlefield
+5. GNU UNIFONT, in Battlefield
 
 https://unifoundry.com/unifont/
 Letters that the game's font lacks, in assets/betterhud/textures/. By Roman
 Czyborra, Paul Hardy, Qianqian Fang and others. SIL Open Font License 1.1, below.
 
 
-7. BARLOW, in Battlefield
+6. BARLOW, in Battlefield
 
 https://github.com/jpt/barlow
 assets/battlefield/font/loadout/barlow_condensed_bold.ttf, and words in pictures
@@ -102,7 +73,7 @@ of the menus. SIL Open Font License 1.1, below. Copyright 2017 The Barlow Projec
 Authors (https://github.com/jpt/barlow)
 
 
-8. SOUNDS, in Battlefield
+7. SOUNDS, in Battlefield
 
 These recordings in assets/bf_sound/sounds/ are in the public domain, or their
 authors gave up their rights (CC0 1.0). We thank them all the same:
