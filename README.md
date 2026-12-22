@@ -11,7 +11,6 @@ which the game checks after the download.
 servers and nothing else: no copies, no changes, no use on other servers or in other projects. The full text, in English and in
 Polish, is in [LICENSE](LICENSE) and inside every pack.
 
-Parts made by other people belong to them and stay under their terms: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). The
-textures of the RPG are based on [Dokucraft, The Saga Continues](https://dokucraft.co.uk/).
+Parts made by other people belong to them and stay under their terms: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
