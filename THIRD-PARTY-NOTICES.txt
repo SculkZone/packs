@@ -51,11 +51,12 @@ in assets/betterhud/ were made by this plugin or build on it. MIT License,
 below. Copyright (c) 2024-2025 toxicity188
 
 
-4. BETTERMODEL, in Battlefield
+4. BETTERMODEL, in both packs
 
 https://github.com/toxicity188/BetterModel
-The files in assets/bf_creature/ were put together by this plugin from our own
-models. MIT License, below. Copyright (c) 2024-2026 toxicity188
+The files in assets/bf_creature/ in Battlefield and in assets/rpg_figure/ in RPG
+were put together by this plugin from our own models. MIT License, below.
+Copyright (c) 2024-2026 toxicity188
 
 
 5. GNU UNIFONT, in Battlefield
@@ -65,12 +66,14 @@ Letters that the game's font lacks, in assets/betterhud/textures/. By Roman
 Czyborra, Paul Hardy, Qianqian Fang and others. SIL Open Font License 1.1, below.
 
 
-6. BARLOW, in Battlefield
+6. BARLOW, in every pack
 
 https://github.com/jpt/barlow
-assets/battlefield/font/loadout/barlow_condensed_bold.ttf, and words in pictures
-of the menus. SIL Open Font License 1.1, below. Copyright 2017 The Barlow Project
-Authors (https://github.com/jpt/barlow)
+assets/battlefield/font/loadout/barlow_condensed_bold.ttf in Battlefield,
+assets/rpg/font/screen/barlowcondensed-bold.ttf in RPG,
+assets/sculkzone/font/menu/barlow_condensed_bold.ttf in the lobby, and words in
+pictures of the menus. SIL Open Font License 1.1, below. Copyright 2017
+The Barlow Project Authors (https://github.com/jpt/barlow)
 
 
 7. SOUNDS, in Battlefield
@@ -91,6 +94,15 @@ authors gave up their rights (CC0 1.0). We thank them all the same:
                          GboxMikeFozzy          CC0 1.0
     ambience/siren_far_1 United States Navy     public domain in the USA
     radio/static_1       Oreocooke              CC0 1.0
+
+
+8. EB GARAMOND, in RPG
+
+https://github.com/octaviopardo/EBGaramond12
+The golden letters painted in assets/rpg/textures/font/screen/letters*.png follow
+its outlines; the font itself is not in the pack. SIL Open Font License 1.1,
+below. Copyright 2017 The EB Garamond Project Authors
+(https://github.com/octaviopardo/EBGaramond12)
 
 
 The repository that the packs are built from also holds plugins and libraries of
@@ -122,7 +134,7 @@ SOFTWARE.
 
 
 ================================================================================
-SIL Open Font License (Barlow, GNU Unifont)
+SIL Open Font License (Barlow, EB Garamond, GNU Unifont)
 ================================================================================
 
 -----------------------------------------------------------
